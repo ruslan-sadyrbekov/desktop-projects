@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from PyPDF2 import PdfWriter
+from pypdf import PdfWriter
 
 from demo_data import create_demo_files
 from run import TextReader, list_words, open_database, read_document, save_words

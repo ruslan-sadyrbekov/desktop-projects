@@ -6,7 +6,7 @@ from pathlib import Path
 from tkinter import filedialog, messagebox
 
 from docx import Document
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 
 
 PROJECT_DIR = Path(__file__).parent

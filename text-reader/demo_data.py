@@ -1,8 +1,8 @@
 from pathlib import Path
 
 from docx import Document
-from PyPDF2 import PdfWriter
-from PyPDF2.generic import DecodedStreamObject, DictionaryObject, NameObject
+from pypdf import PdfWriter
+from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
 
 
 DEMO_TEXT = "Python and SQL.\npython document exercise."
